@@ -1,0 +1,1145 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ================= ROOT ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+/* 
+.home{
+    min-height:100vh;
+    width:100%;
+    padding:30px;
+    background:#0f172a;
+    color:#fff;
+} */
+.home {
+    margin-left: 260px;
+    min-height: 100%;
+    padding: 30px;
+    background: #0f172a;
+    color: white;
+}
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+    font-size:24px;
+    font-weight:600;
+    color:#fff;
+    margin-bottom:22px;
+}
+
+/* ================= WELCOME CARD ================= */
+
+.welcome-card{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:25px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin-bottom:35px;
+
+    transition:.35s;
+}
+
+.welcome-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#3b82f6;
+
+    box-shadow:0 15px 35px rgba(59,130,246,.25);
+
+}
+
+/* Left */
+
+.welcome-card h1{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.welcome-card h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+}
+
+.welcome-card span{
+
+    color:#60a5fa;
+
+}
+
+.welcome-card p{
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+}
+
+/* Semester */
+
+.semester-card{
+
+    min-width:190px;
+
+    text-align:center;
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:28px 20px;
+
+    transition:.35s;
+
+}
+
+.semester-card:hover{
+
+    transform:scale(1.05);
+
+    background:#2563eb;
+
+}
+
+.semester-card h3{
+
+    font-size:16px;
+
+    color:#d1d5db;
+
+    margin-bottom:10px;
+
+}
+
+.semester-card h1{
+
+    font-size:48px;
+
+    color:#fff;
+
+}
+
+/* ================= SUBJECTS ================= */
+
+.subjects-section{
+
+    margin-bottom:40px;
+
+}
+
+.subjects-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:22px;
+
+}
+
+.subject-card{
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    border:1px solid transparent;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.subject-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#3b82f6;
+
+    box-shadow:0 15px 30px rgba(59,130,246,.22);
+
+}
+
+.subject-card h3{
+
+    font-size:20px;
+
+    margin-bottom:12px;
+
+    color:#fff;
+
+}
+
+.subject-card p{
+
+    color:#cbd5e1;
+
+    line-height:1.6;
+
+}
+
+/* ================= PROGRESS ================= */
+
+.progress-section{
+
+    margin-top:10px;
+
+}
+
+.progress-card{
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    transition:.35s;
+
+}
+
+.progress-card:hover{
+
+    box-shadow:0 15px 30px rgba(59,130,246,.22);
+
+}
+
+.progress-item{
+
+    margin-bottom:28px;
+
+}
+
+.progress-item:last-child{
+
+    margin-bottom:0;
+
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:12px;
+
+    font-weight:500;
+
+    color:#f8fafc;
+
+}
+
+/* Progress Bar */
+
+.progress-bar{
+
+    width:100%;
+
+    height:12px;
+
+    background:#334155;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #3b82f6,
+        #60a5fa
+    );
+
+    animation:loadBar 2s ease;
+
+}
+
+/* Animation */
+
+@keyframes loadBar{
+
+    from{
+
+        width:0;
+
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .welcome-card{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .semester-card{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .home{
+
+        padding:20px;
+
+    }
+
+    .welcome-card{
+
+        padding:25px;
+
+    }
+
+    .welcome-card h1{
+
+        font-size:28px;
+
+    }
+
+    .welcome-card h2{
+
+        font-size:22px;
+
+    }
+
+    .semester-card h1{
+
+        font-size:36px;
+
+    }
+
+    .section-title{
+
+        font-size:20px;
+
+    }
+
+}
+
+/* STATS + CHART + CALENDAR
+==========================================================*/
+
+/* ================= STATS SECTION ================= */
+
+.stats-section{
+    margin:35px 0;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+}
+
+.stat-card{
+
+    position:relative;
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.12);
+
+    top:-80px;
+    right:-80px;
+
+    transition:.4s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#3b82f6;
+
+    box-shadow:0 18px 35px rgba(59,130,246,.22);
+
+}
+
+.stat-card:hover::before{
+
+    transform:scale(1.3);
+
+}
+
+.stat-icon{
+
+    width:58px;
+    height:58px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    border-radius:15px;
+
+    margin-bottom:18px;
+
+    color:#fff;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    font-size:28px;
+
+}
+
+.stat-title{
+
+    color:#94a3b8;
+
+    font-size:15px;
+
+    margin-bottom:8px;
+
+}
+
+.stat-value{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#fff;
+
+}
+
+.stat-subtitle{
+
+    color:#22c55e;
+
+    margin-top:8px;
+
+    font-size:14px;
+
+}
+
+/* ================= CHART + CALENDAR ================= */
+
+.chart-calendar{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:22px;
+
+    margin-top:40px;
+
+}
+
+/* ================= PERFORMANCE CHART ================= */
+
+.chart-card{
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.chart-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.20);
+
+}
+
+.chart-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.chart-header h2{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.chart-header span{
+
+    color:#60a5fa;
+
+    font-size:14px;
+
+}
+
+.chart-placeholder{
+
+    height:300px;
+
+    border-radius:15px;
+
+    background:#0f172a;
+
+    border:2px dashed #334155;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#64748b;
+
+    font-size:18px;
+
+}
+
+/* ================= CALENDAR ================= */
+
+.calendar-card{
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.calendar-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.20);
+
+}
+
+.calendar-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:22px;
+
+}
+
+.calendar-title h2{
+
+    font-size:22px;
+
+}
+
+.calendar-title span{
+
+    color:#60a5fa;
+
+}
+
+.calendar-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:10px;
+
+}
+
+.day-name{
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.day{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.day:hover{
+
+    background:#2563eb;
+
+}
+
+.today{
+
+    background:#2563eb;
+
+    font-weight:700;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+    .chart-calendar{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .chart-placeholder{
+
+        height:220px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .calendar-grid{
+
+        gap:6px;
+
+    }
+
+    .day{
+
+        width:34px;
+        height:34px;
+
+        font-size:14px;
+
+    }
+
+}
+
+/*  ANIMATIONS + FINAL POLISH
+==========================================================*/
+
+/* ================= SMOOTH SCROLL ================= */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ================= CUSTOM SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#3b82f6;
+}
+
+/* ================= FADE ANIMATION ================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(35px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.welcome-card,
+.stat-card,
+.subject-card,
+.progress-card,
+.chart-card,
+.calendar-card{
+
+    animation:fadeUp .8s ease forwards;
+
+}
+
+/* Delay */
+
+.welcome-card{
+    animation-delay:.1s;
+}
+
+.stat-card:nth-child(1){
+    animation-delay:.2s;
+}
+
+.stat-card:nth-child(2){
+    animation-delay:.3s;
+}
+
+.stat-card:nth-child(3){
+    animation-delay:.4s;
+}
+
+.stat-card:nth-child(4){
+    animation-delay:.5s;
+}
+
+.subject-card:nth-child(1){
+    animation-delay:.4s;
+}
+
+.subject-card:nth-child(2){
+    animation-delay:.5s;
+}
+
+.subject-card:nth-child(3){
+    animation-delay:.6s;
+}
+
+/* ================= HOVER EFFECT ================= */
+
+.subject-card:hover,
+.stat-card:hover,
+.chart-card:hover,
+.calendar-card:hover,
+.progress-card:hover{
+
+    transform:translateY(-8px) scale(1.02);
+
+}
+
+/* ================= CARD GLOW ================= */
+
+.subject-card:hover{
+
+    box-shadow:
+        0 0 18px rgba(37,99,235,.25),
+        0 0 35px rgba(59,130,246,.18);
+
+}
+
+.stat-card:hover{
+
+    box-shadow:
+        0 0 20px rgba(37,99,235,.28),
+        0 0 40px rgba(59,130,246,.18);
+
+}
+
+.progress-card:hover{
+
+    box-shadow:
+        0 0 18px rgba(37,99,235,.25);
+
+}
+
+.chart-card:hover{
+
+    box-shadow:
+        0 0 22px rgba(37,99,235,.25);
+
+}
+
+.calendar-card:hover{
+
+    box-shadow:
+        0 0 22px rgba(37,99,235,.25);
+
+}
+
+/* ================= ICON ROTATE ================= */
+
+.subject-card:hover .subject-icon{
+
+    transform:rotate(10deg) scale(1.1);
+
+}
+
+.stat-card:hover .stat-icon{
+
+    transform:scale(1.1);
+
+}
+
+.subject-icon,
+.stat-icon{
+
+    transition:.35s ease;
+
+}
+
+/* ================= BUTTON EFFECT ================= */
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ================= PROGRESS ANIMATION ================= */
+
+.progress-fill{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.progress-fill::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.45),
+        transparent
+    );
+
+    animation:shine 2.5s infinite;
+
+}
+
+@keyframes shine{
+
+    100%{
+
+        left:120%;
+
+    }
+
+}
+
+/* ================= TITLE UNDERLINE ================= */
+
+.section-title{
+
+    position:relative;
+
+    width:max-content;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:60%;
+
+    height:3px;
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+/* ================= SELECTION ================= */
+
+::selection{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .home{
+
+        padding:25px;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .welcome-card{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .semester-card{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .section-title{
+
+        font-size:22px;
+
+    }
+
+    .stat-value{
+
+        font-size:28px;
+
+    }
+
+    .welcome-card h1{
+
+        font-size:28px;
+
+    }
+
+    .welcome-card h2{
+
+        font-size:22px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .home{
+
+        padding:18px;
+
+    }
+
+    .welcome-card{
+
+        padding:20px;
+
+    }
+
+    .subject-card,
+    .stat-card,
+    .progress-card,
+    .chart-card,
+    .calendar-card{
+
+        padding:20px;
+
+    }
+
+    .semester-card h1{
+
+        font-size:32px;
+
+    }
+
+    .progress-info{
+
+        font-size:14px;
+
+    }
+
+}
+
+/* ================= BACKGROUND GLOW ================= */
+
+.home{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.home::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(37,99,235,.08);
+
+    top:-180px;
+    right:-180px;
+
+    filter:blur(90px);
+
+    pointer-events:none;
+
+}
+
+.home::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.05);
+
+    bottom:-150px;
+    left:-150px;
+
+    filter:blur(80px);
+
+    pointer-events:none;
+
+}
