@@ -3,7 +3,7 @@ import "./About.css";
 
 const About = () => {
   return (
-    <div className="about-container">
+    <section id="about" className="about-container">
 
       {/* Hero Section */}
       <section className="about-hero">
@@ -196,7 +196,7 @@ const About = () => {
       </footer>
 
 
-    </div>
+    </section>
   );
 };
 

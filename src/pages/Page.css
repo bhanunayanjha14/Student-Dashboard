@@ -21,13 +21,10 @@
 
 /*  Services Css */
 .services{
-
+    margin-left: 80px;
     min-height:100vh;
-
     padding:50px;
-
     background:#f8fafc;
-
 }
 
 .services-header{

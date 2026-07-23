@@ -1,18 +1,25 @@
-.app-layout{
-    display:flex;
-}
-
 .main-content{
-    margin-left:80px;
+
+    margin-left:250px;
+
     margin-top:75px;
-    padding:20px;
-    width:calc(100% - 80px);
 
-    min-height:calc(100vh - 75px);
+    width:calc(100% - 250px);
 
-    padding:30px;
+    min-height:100vh;
 
     background:#f5f7fb;
 
-    transition:.3s;
+}
+
+@media(max-width:768px){
+
+.main-content{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
 }

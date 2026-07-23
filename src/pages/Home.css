@@ -10,16 +10,9 @@
     box-sizing:border-box;
     font-family:"Poppins",sans-serif;
 }
-/* 
-.home{
-    min-height:100vh;
-    width:100%;
-    padding:30px;
-    background:#0f172a;
-    color:#fff;
-} */
+
 .home {
-    margin-left: 260px;
+    margin-left: 80px;
     min-height: 100%;
     padding: 30px;
     background: #0f172a;

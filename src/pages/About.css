@@ -1,7 +1,7 @@
 /* Main Container */
 
 .about-container{
-
+    margin-left: 80px;
     min-height:250px;
     padding:50px;
     background:#f5f7fb;

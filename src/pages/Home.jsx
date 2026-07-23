@@ -1,4 +1,3 @@
-import React from "react";
 import "./Home.css";
 
 const Home = () => {
@@ -20,7 +19,7 @@ const Home = () => {
   else if (hour < 17) greeting = "Good Afternoon 🌤️";
 
   return (
-    <div className="home">
+  <section id="home" className="home">
 
       {/* ================= Welcome ================= */}
 
@@ -140,7 +139,7 @@ const Home = () => {
 
       </div>
 
-    </div>
+    </section>
   );
 };
 

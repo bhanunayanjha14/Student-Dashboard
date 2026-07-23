@@ -11,7 +11,7 @@ import {
 
 export default function Services() {
   return (
-    <section className="services">
+    <section id="services" className="services">
 
       <div className="services-header">
 

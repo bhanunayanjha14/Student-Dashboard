@@ -1,5 +1,3 @@
-import "./Page.css";
-
 import {
   FaGithub,
   FaLinkedin,
@@ -10,7 +8,7 @@ import {
 
 export default function Contact() {
   return (
-    <footer className="footer">
+    <footer id="contact" className="footer">
 
       <div className="footer-container">
 
@@ -36,14 +34,10 @@ export default function Contact() {
 
           <h3>Quick Links</h3>
 
-          <a href="/">Home</a>
-
-          <a href="/about">About</a>
-
-          <a href="/services">Services</a>
-
-          <a href="/contact">Contact</a>
-
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
         </div>
 
         {/* Contact */}
